@@ -7,6 +7,10 @@
     {
       "gambar": "/images/destinasi/carousel/1/gambar.jpeg",
       "judul": "Pantai Citra"
+    },
+    {
+      "gambar": "/images/destinasi/carousel/2/gambar.png",
+      "judul": "Pantai Anugerah"
     }
   ],
   "greeting": "Selamat Datang di Portal",
